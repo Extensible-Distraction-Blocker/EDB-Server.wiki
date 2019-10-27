@@ -4,6 +4,8 @@ Welcome to the EDB-Server wiki!
 `localhost:3000`
 
 * Auth
+- 회원가입
+로그인
 
 * 잠금 정책
 
