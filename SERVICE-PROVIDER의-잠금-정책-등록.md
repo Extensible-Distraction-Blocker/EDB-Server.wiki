@@ -28,7 +28,7 @@ body | url |  external service URL
 <pre><code>{
     "status": 204,
     "success": false,
-    "message": "잠금 정책 등록 권한이 없습니다."
+    "message": "SERVICE PROVIDER 권한이 없습니다."
 }
 </code></pre>
 
