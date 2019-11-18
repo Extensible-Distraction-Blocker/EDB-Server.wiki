@@ -5,7 +5,7 @@
 ------| ----------|-----
 header | Content-Type| application/json
 header | token |  token
-params | lockIdx | lock plugin index
+params | lockIdx | lock plugin idx
 
 ### response example
 <pre><code>{
