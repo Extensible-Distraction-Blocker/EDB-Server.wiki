@@ -17,7 +17,7 @@ header | token | token
             "user_idx": 1,
             "lock_idx": 3,
             "name": "잠금정책3",
-            "configuration": "https://www.naver.com",
+            "configuration": "{object:{chrome}}",
             "start_time" : "13:00:00",
             "end_time" : "21:00:00",
         },
@@ -25,7 +25,7 @@ header | token | token
             "user_idx": 1,
             "lock_idx": 8,
             "name": "잠금정책8",
-            "configuration": "https://www.naver.com",
+            "configuration": "{object:{game1.exe}}",
             "start_time" : "13:00:00",
             "end_time" : "19:30:00",
         }
