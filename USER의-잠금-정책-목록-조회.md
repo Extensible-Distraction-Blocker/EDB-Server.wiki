@@ -15,17 +15,17 @@ header | token | token
     "data": [
         {
             "lock_idx": 3,
-            "name": "잠금정책3",
-            "configuration": "{object:{chrome}}",
-            "start_time" : "13:00:00",
-            "end_time" : "21:00:00",
+            "name": "잠금정책2",
+            "configuration": "{object:chrome}",
+            "start_time": "08:19:00",
+            "end_time": "08:19:00"
         },
         {
-            "lock_idx": 8,
-            "name": "잠금정책8",
-            "configuration": "{object:{game1.exe}}",
-            "start_time" : "13:00:00",
-            "end_time" : "19:30:00",
+            "lock_idx": 5,
+            "name": "잠금정책4",
+            "configuration": "{object:game.exe}",
+            "start_time": "11:19:00",
+            "end_time": "11:19:00"
         }
     ]
 }
