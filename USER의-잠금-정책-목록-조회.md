@@ -14,7 +14,6 @@ header | token | token
     "message": "USER의 잠금 정책 조회 성공",
     "data": [
         {
-            "user_idx": 1,
             "lock_idx": 3,
             "name": "잠금정책3",
             "configuration": "{object:{chrome}}",
@@ -22,7 +21,6 @@ header | token | token
             "end_time" : "21:00:00",
         },
         {
-            "user_idx": 1,
             "lock_idx": 8,
             "name": "잠금정책8",
             "configuration": "{object:{game1.exe}}",
