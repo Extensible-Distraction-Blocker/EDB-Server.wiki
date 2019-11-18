@@ -9,7 +9,7 @@
 ## 잠금 정책
 * [가능한 잠금 정책 목록 조회](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%9E%A0%EA%B8%88-%EC%A0%95%EC%B1%85-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 * [USER의 특정 잠금 정책 조회](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/USER%EC%9D%98-%ED%8A%B9%EC%A0%95-%EC%9E%A0%EA%B8%88-%EC%A0%95%EC%B1%85-%EC%A1%B0%ED%9A%8C)
-* [USER가 가진 잠금 정책 목록 조회(불러오기)](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/USER%EC%9D%98-%EC%9E%A0%EA%B8%88-%EC%A0%95%EC%B1%85-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+* [USER가 가진 잠금 정책 목록 조회](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/USER%EC%9D%98-%EC%9E%A0%EA%B8%88-%EC%A0%95%EC%B1%85-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 * [USER의 잠금 정책 등록](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/USER%EC%9D%98-%EC%9E%A0%EA%B8%88-%EC%A0%95%EC%B1%85-%EB%93%B1%EB%A1%9D)
 * [SERVICE PROVIDER의 잠금 정책 등록](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/SERVICE-PROVIDER%EC%9D%98-%EC%9E%A0%EA%B8%88-%EC%A0%95%EC%B1%85-%EB%93%B1%EB%A1%9D)
 * [특정 잠금 정책 설정 등록](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/%EC%9E%A0%EA%B8%88%EC%A0%95%EC%B1%85-%EC%84%A4%EC%A0%95-%EB%93%B1%EB%A1%9D)
