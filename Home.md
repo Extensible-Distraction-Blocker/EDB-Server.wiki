@@ -24,8 +24,8 @@ Welcome to the EDB-Server wiki!
 * [SERVICE PROVIDER의 외부 서비스 등록](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/%EC%99%B8%EB%B6%80%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%93%B1%EB%A1%9D)
 * [일반 USER의 외부 서비스 등록](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/%EC%9D%BC%EB%B0%98USER%EC%9D%98-%EC%99%B8%EB%B6%80%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%93%B1%EB%A1%9D)
 * [일반 USER의 특정 외부 서비스 삭제](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/USER%EC%9D%98-%EC%99%B8%EB%B6%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%82%AD%EC%A0%9C)
-* SERVICE PROVIDER의 외부 서비스 수정
-* 특정 외부 서비스 달성 여부 갱신
+* [특정 외부 서비스 달성 여부 갱신](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%99%B8%EB%B6%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%8B%AC%EC%84%B1-%EC%97%AC%EB%B6%80-%EA%B0%B1%EC%8B%A0)
+* [SERVICE PROVIDER의 특정 외부 서비스 수정]()
 
 ## 접근 관리자
 * 접근 관리자의 접근 관리 대상 목록 조회
