@@ -1,4 +1,4 @@
-Welcome to the EDB-Server wiki!
+글씨를 클릭하면 해당 링크로 이동합니다.
 
 # BASE URL
 `localhost:3000`
