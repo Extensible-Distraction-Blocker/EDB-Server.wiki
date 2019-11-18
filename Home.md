@@ -14,7 +14,7 @@
 * [SERVICE PROVIDER의 잠금 정책 등록](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/SERVICE-PROVIDER%EC%9D%98-%EC%9E%A0%EA%B8%88-%EC%A0%95%EC%B1%85-%EB%93%B1%EB%A1%9D)
 * [특정 잠금 정책 설정 등록](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/%EC%9E%A0%EA%B8%88%EC%A0%95%EC%B1%85-%EC%84%A4%EC%A0%95-%EB%93%B1%EB%A1%9D)
 * [특정 잠금 대상/시간/목표 등 삭제](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%9E%A0%EA%B8%88-%EC%A0%95%EC%B1%85-%EC%84%A4%EC%A0%95-%EC%82%AD%EC%A0%9C)
-* [특정 잠금 대상/시간/목표 등 수정]()
+* [특정 잠금 대상/시간/목표 등 수정](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%9E%A0%EA%B8%88-%EC%A0%95%EC%B1%85-%EC%84%A4%EC%A0%95-%EC%88%98%EC%A0%95)
 
  
 ## 외부 서비스
