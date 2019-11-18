@@ -24,7 +24,7 @@ params | externalIdx |  external service Idx
 }
 </code></pre>
 
-### 필요한 값이 잘못된 경우
+### 필요한 값이 모두 보내지지 않는 경우
 <pre><code>{
     "status": 400,
     "success": false,
@@ -32,7 +32,7 @@ params | externalIdx |  external service Idx
 }
 </code></pre>
 
-### 필요한 값이 모두 보내지지 않는 경우
+### 필요한 값이 잘못된 경우
 <pre><code>{
     "status": 400,
     "success": false,
