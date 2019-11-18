@@ -27,3 +27,19 @@ header | token |  token
     ]
 }
 </code></pre>
+
+### 필요한 값이 보내지지 않는 경우
+<pre><code>{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다."
+}
+</code></pre>
+
+### 서버 내부 오류
+<pre><code>{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 오류"
+}
+</code></pre>
