@@ -24,6 +24,14 @@ body | url |  external service URL
 }
 </code></pre>
 
+### 권한이 없는 경우
+<pre><code>{
+    "status": 204,
+    "success": false,
+    "message": "잠금 정책 등록 권한이 없습니다."
+}
+</code></pre>
+
 ### 등록에 실패한 경우
 <pre><code>{
     "status": 204,
