@@ -34,15 +34,13 @@ body | externalServiceDetailNames |  external service details
 }
 </code></pre>
 
-
 ### 권한이 없는 경우
 <pre><code>{
     "status": 204,
     "success": false,
-    "message": "서비스 제공 권한이 없습니다."
+    "message": "SERVICE PROVIDER 권한이 없습니다."
 }
 </code></pre>
-
 
 ### 이미 등록한 경우
 <pre><code>{
