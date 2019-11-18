@@ -6,9 +6,6 @@ Welcome to the EDB-Server wiki!
 ## Auth
 * [회원가입](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 * [로그인](https://github.com/Extensible-Distraction-Blocker/EDB-Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-* 회원 정보 조회
-* 회원 정보 수정
-* 회원 탈퇴
 
 ## 잠금 정책
 * 일반 USER가 가진 잠금 정책 목록 조회
