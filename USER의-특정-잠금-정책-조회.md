@@ -19,8 +19,7 @@ params | lockIdx | lock plugin index
             "name": "잠금정책3",
             "configuration": "{object:{chrome}}",
             "start_time" : "13:00:00",
-            "end_time" : "21:00:00",
-            "url" : "설치url"
+            "end_time" : "21:00:00"
         }
     ]
 }
